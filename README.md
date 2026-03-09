@@ -137,10 +137,4 @@ Data Structures:
                 │
                 ▼
            LoadedMaterial ⇄ LoadedMaterial     (doubly linked list)
-```
 
----
-
-## 📝 License
-
-This project is licensed under the [MIT License](LICENSE).

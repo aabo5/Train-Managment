@@ -1,0 +1,19 @@
+TRAIN:T123:2
+MATERIALS:3
+M:Large Box:200.00:50:0
+M:Medium Box:150.00:50:10
+M:Small Box:100.00:50:12
+WAGON:1:1000.00:1000.00
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+L:Small Box
+WAGON:2:1000.00:200.00
+L:Small Box
+L:Small Box
